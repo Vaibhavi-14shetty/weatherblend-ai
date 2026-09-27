@@ -8,3 +8,6 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep prototype forecast scenarios and derived display data in a client-safe data module; simulated values must remain clearly labeled until operational APIs are connected.
+- Use TanStack's existing root route for the prototype and client-side workspace views so the demo retains shared location, variable, and run state across sections.
