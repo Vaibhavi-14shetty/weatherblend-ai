@@ -1,0 +1,3 @@
+- [x] Build a responsive operational dashboard and navigation for every requested view.
+- [x] Add simulated city forecasts, adaptive weights, charts, map, alerts, run sequence, verification and learning loop.
+- [x] Validate desktop/mobile rendering and interactions.
